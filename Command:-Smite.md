@@ -2,6 +2,7 @@
 - player (The player you want to smite)
 
 # Optional Parameters
+- None
 
 # Description
 - Let's you summon a lightning on the mentioned player.
