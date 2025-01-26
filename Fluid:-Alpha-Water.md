@@ -7,4 +7,4 @@
 - None
 
 # History
-- [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Liquids got added.
+- [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Liquid got added.
