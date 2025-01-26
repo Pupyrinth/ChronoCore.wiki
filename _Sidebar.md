@@ -1,5 +1,7 @@
 - [Home](https://github.com/Aethrexal/Eternally-Random/wiki)
 - [Changelogs](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs)
+- Configs
+  - [Server](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server)
 - Blocks
   - [Angel Block](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Angel-Block)
 - Commands
