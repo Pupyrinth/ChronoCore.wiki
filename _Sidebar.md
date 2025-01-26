@@ -8,7 +8,7 @@
   - [Angel Block](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Angel-Block)
 - Commands
   - [dc](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-dc)
-  - [Smite](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Smite)
+  - [smite](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Smite)
 - Dimensions
   - [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis)
 - Fluids
