@@ -2,6 +2,7 @@
 - Blocks
   - [Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Acutoreite-Ore)
   - [Alpha Cobblestone](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Cobblestone)
+  - [Alpha Dandelion](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Dandelion)
   - [Alpha Dirt](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Dirt)
   - [Alpha Grass Block](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Grass-Block)
   - [Alpha Oak Leaves](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Oak-Leaves)
