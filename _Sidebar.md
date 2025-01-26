@@ -3,6 +3,8 @@
 - Configs
   - [Common](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common)
   - [Server](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server)
+- Biomes
+  - [Alpha](https://github.com/Aethrexal/Eternally-Random/wiki/Biome:-Alpha)
 - Blocks
   - [Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Acutoreite-Ore)
   - [Angel Block](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Angel-Block)
