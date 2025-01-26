@@ -16,7 +16,7 @@
   - [Charged Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Charged-Acutoreite)
   - [Purple Gold](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold)
 - Mechanics
-  - [Shear on Wool](https://github.com/Aethrexal/Eternally-Random/wiki/Mechanics#Shear-On-Wool)
+  - [Shear on Wool](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Shear-On-Wool)
 
 # 1.0.0
 - Crafting Recipes
