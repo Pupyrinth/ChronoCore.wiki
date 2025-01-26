@@ -43,6 +43,7 @@
   - [Bedrock Breaker](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Bedrock-Breaker)
   - [Charged Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Charged-Acutoreite)
   - [Purple Gold](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold)
+  - [The Eternal Guide](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-The-Eternal-Guide)
 - Mechanics
   - [Death Counter](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Death-Counter)
   - [Last Played](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Last-Played)
