@@ -1,1 +1,1 @@
-Found any typos or other mistakes with the wiki? Report them [here](https://github.com/Aethrexal/Eternally-Random/issues)!
+Found any typos or other mistakes? Report them [here](https://github.com/Aethrexal/Eternally-Random/issues)!
