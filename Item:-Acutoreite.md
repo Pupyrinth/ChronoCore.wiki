@@ -6,6 +6,7 @@ Dropped from [Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki
 # Usage
 - Used to craft [Bedrock Breaker](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Bedrock-Breaker)
 - Used to craft [Charged Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Charged-Acutoreite)
+- Used to craft [The Eternal Wiki](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-The-Eternal-Wiki)
 
 # History
 - [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Item got added.
