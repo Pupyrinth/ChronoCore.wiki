@@ -13,6 +13,7 @@
   - [Alpha Poppy](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Poppy)
   - [Alpha Sand](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Sand)
   - [Alpha Stone](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Stone)
+  - [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator)
 - Commands
   - [dc](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-dc)
   - [played](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Played)
