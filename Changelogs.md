@@ -3,6 +3,7 @@
   - [Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Acutoreite-Ore)
 - Commands
   - [dc](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-dc)
+  - [played](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Played)
   - [playtime](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-playtime)
 - Configs
   - [Common](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common)
