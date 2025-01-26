@@ -10,6 +10,8 @@
   - [Smite](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Smite)
 - Dimensions
   - [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis)
+- Fluids
+  - [Colored Water](https://github.com/Aethrexal/Eternally-Random/wiki/Fluid:-Colored-Water)
 - Items
   - [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite)
   - [Bedrock Breaker](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Bedrock-Breaker)
