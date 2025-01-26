@@ -1,3 +1,12 @@
+## Leather
+Crafted in either Furnace or Blast Furnace
+- 1 Rotten Flesh
+
+![CraftingLeather](https://github.com/user-attachments/assets/28acc314-18d3-414d-a76b-78ad750a22a5)
+
+### History
+- [1.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#1.0.0): Recipe got added.
+
 ## Name Tag
 Shapeless crafting (Can be crafting in Inventory as well)
 - 1 String
