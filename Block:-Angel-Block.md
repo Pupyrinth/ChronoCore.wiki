@@ -5,7 +5,7 @@ Crafted in a normal Crafting Table
 - 8 _Any_ colored Wool
 - 1 Phantom Membrane
 
-![CraftingAngelBlock](https://github.com/user-attachments/assets/10f37de2-6a6e-43dd-98ad-a845f7bae51b)
+![CraftingAngelBlock](https://github.com/user-attachments/assets/bf5ea34c-91ae-42e0-a8cf-af1b13bf7642)
 
 # Mechanics
 - Can be placed in the air
