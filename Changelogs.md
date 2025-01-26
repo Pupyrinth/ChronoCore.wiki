@@ -1,3 +1,7 @@
+# 2.0.0
+- Blocks
+  - [Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Acutoreite-Ore)
+
 # 1.0.0
 - Crafting Recipes
   - Name Tag
