@@ -2,9 +2,7 @@
 
 # Obtaining
 Crafted in a normal Crafting Table
-- 
-
-![CraftingAngelBlock](https://github.com/user-attachments/assets/10f37de2-6a6e-43dd-98ad-a845f7bae51b)
+- W.I.P
 
 # Mechanics
 - Generates power by pulling it from the [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis) dimension
