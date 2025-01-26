@@ -10,7 +10,7 @@
 ## Playtime
 - If enabled, will track everyones playtime.
 - Only works in servers.
-- Get everyones playtime by running [/playtime](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-playtime).
+- Get everyones playtime by running [/playtime](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Playtime).
 - Config to Enable or Disable can be found in [eternallyrandom-server.toml](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server).
 
 ### History
