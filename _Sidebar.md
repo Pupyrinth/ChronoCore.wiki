@@ -1,6 +1,7 @@
 - [Home](https://github.com/Aethrexal/Eternally-Random/wiki)
 - [Changelogs](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs)
 - [Stand Alone Recipes](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes)
+  - [Horse Armor](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#horse-armor-irongolddiamond)
   - [Leather](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Leather)
   - [Name Tag](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Name-Tag)
   - [Saddle](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Saddle)
