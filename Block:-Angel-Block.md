@@ -4,6 +4,7 @@
 # Obtaining
 - 8 _Any_ colored wool
 - 1 Phantom Membrane
+
 ![CraftingAngelBlock](https://github.com/user-attachments/assets/10f37de2-6a6e-43dd-98ad-a845f7bae51b)
 
 # Mechanics
