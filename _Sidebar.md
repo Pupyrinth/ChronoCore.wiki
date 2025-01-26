@@ -15,7 +15,7 @@
   - [Bedrock Breaker](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Bedrock-Breaker)
   - [Charged Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Charged-Acutoreite)
   - [Purple Gold](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold)
-- Mechanics
+- Stand Alone Mechanics
   - [Shear on Wool](https://github.com/Aethrexal/Eternally-Random/wiki/Mechanics#Shear-On-Wool)
 - Stand Alone Recipes
   - [Horse Armor](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#horse-armor-irongolddiamond)
