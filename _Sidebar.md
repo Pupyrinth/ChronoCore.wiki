@@ -4,6 +4,7 @@
   - [Common](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common)
   - [Server](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server)
 - Blocks
+  - [Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Acutoreite-Ore)
   - [Angel Block](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Angel-Block)
 - Commands
   - [Smite](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Smite)
