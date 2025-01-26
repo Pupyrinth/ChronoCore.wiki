@@ -1,1 +1,4 @@
-- [home](https://github.com/Aethrexal/Eternally-Random/wiki)
+- [Home](https://github.com/Aethrexal/Eternally-Random/wiki)
+- [Changelogs](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs)
+- Dimensions
+  - [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis)
