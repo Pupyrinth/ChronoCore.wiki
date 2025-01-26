@@ -2,5 +2,9 @@
 - [Changelogs](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs)
 - Blocks
   - [Angel Block](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Angel-Block)
+- Commands
+  - - [Smite](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Smite)
 - Dimensions
   - [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis)
+- Standalone Recipes
+  - [Name Tag](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipe:-Name-Tag)
