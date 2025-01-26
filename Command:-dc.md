@@ -5,7 +5,7 @@
 - None
 
 # Description
-- Gets everyone ones deaths, if they have any.
+- Gets everyones deaths, if they have any.
 
 # Configs
 The configs for the command can be located in the file [eternallyrandom-server.toml](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server)
