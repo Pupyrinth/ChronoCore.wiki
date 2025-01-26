@@ -14,6 +14,7 @@
   - [playtime](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Playtime)
   - [smite](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Smite)
 - Dimensions
+  - [Alpha](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Alpha)
   - [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis)
 - Fluids
   - [Colored Water](https://github.com/Aethrexal/Eternally-Random/wiki/Fluid:-Colored-Water)
