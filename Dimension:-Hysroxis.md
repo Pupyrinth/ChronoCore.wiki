@@ -14,9 +14,11 @@
 
 # Way Out
 - The portal out is a bit difficult to find. But look for a random light source
-- The portal will be where the light is the brightest
 
 ![HysroxisDimensionWayOutLight](https://github.com/user-attachments/assets/6c3bcdd1-6e64-462d-8910-2eee7041c487)
+
+- The portal will be where the light is the brightest
+
 ![HysroxisDimensionPortalOut](https://github.com/user-attachments/assets/8b65a6ab-8503-4e1e-9efd-821580fe8a82)
 
 # History
