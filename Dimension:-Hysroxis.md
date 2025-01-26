@@ -1,4 +1,23 @@
-# Hysroxis
-Here's everything you need to know about this dimension in order to survive and get out.
+![HysroxisDimension](https://github.com/user-attachments/assets/acf77789-c6f8-439f-ba2f-4d90fa96e02c)
 
-w.i.p
+# Description
+- **At the moment there's no reason to go in here**
+- There's 0.25% of Lightning happening each Tick (There's 20 Ticks in 1 second)
+- Wearing any kind of Armor will _increase_ your risk of getting struck by Lightning
+- Being underground or under a shelter will protect you from the Lightning
+
+# Way In
+- Fully charge the [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator) and keep it On
+- After 10 seconds it will Explode with 3x the power of TNT
+
+![HysroxisDimensionPortalIn](https://github.com/user-attachments/assets/d5062e39-ce8f-4b3b-908b-994978985a54)
+
+# Way Out
+- The portal out is a bit difficult to find. But look for a random light source
+- The portal will be where the light is the brightest
+
+![HysroxisDimensionWayOutLight](https://github.com/user-attachments/assets/6c3bcdd1-6e64-462d-8910-2eee7041c487)
+![HysroxisDimensionPortalOut](https://github.com/user-attachments/assets/8b65a6ab-8503-4e1e-9efd-821580fe8a82)
+
+# History
+- [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0)
