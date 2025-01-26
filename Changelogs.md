@@ -3,7 +3,11 @@
   - [Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Acutoreite-Ore)
 - Configs
   - [Common](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common)
+    - Was created
   - [Server](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server)
+    - Playtime
+    - Death_Count
+    - Last_Played
 
 # 1.0.0
 - Crafting Recipes
