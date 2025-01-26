@@ -8,6 +8,8 @@
     - Playtime
     - Death_Count
     - Last_Played
+- Items
+  - [Purple Gold](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold)
 
 # 1.0.0
 - Crafting Recipes
