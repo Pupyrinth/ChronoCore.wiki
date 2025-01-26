@@ -1,6 +1,4 @@
 # 2.0.0
-- Biomes
-  - [Alpha](https://github.com/Aethrexal/Eternally-Random/wiki/Biome:-Alpha)
 - Blocks
   - [Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Acutoreite-Ore)
   - [Alpha Cobblestone](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Cobblestone)
