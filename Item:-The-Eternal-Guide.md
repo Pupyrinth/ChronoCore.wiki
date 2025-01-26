@@ -5,7 +5,7 @@ Shapeless crafting (Can be crafting in Inventory as well)
 - 1 [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite)
 - 1 Book
 
-![CraftingTheEternalWiki](https://github.com/user-attachments/assets/0b9d3fbc-298e-4273-aa48-9ee667c4ce5a)
+![CraftingTheEternalWiki](https://github.com/user-attachments/assets/359d5323-0503-4483-902d-3e2d6080aaca)
 
 # Usage
 - Sends a Link to the Online Wiki (This one) when held and right clicked
