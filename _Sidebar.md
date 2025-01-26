@@ -21,6 +21,7 @@
   - [Purple Gold](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold)
 - Stand Alone Mechanics
   - [Death Counter](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Death-Counter)
+  - [Last Played](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Last-Played)
   - [Playtime](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Playtime)
   - [Shear on Wool](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Shear-On-Wool)
 - Stand Alone Recipes
