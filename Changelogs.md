@@ -9,16 +9,16 @@
     - Death_Count
     - Last_Played
 - Crafting Recipes
-  - Name Tag
+  - [Phantom Membrane](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Phantom-Membrane)
 - Items
   - [Purple Gold](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold)
 
 # 1.0.0
 - Crafting Recipes
-  - [Name Tag](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Angel-Block)
-  - Iron/Gold/Diamond Horse armor
-  - Saddle
-  - Leather
+  - [Name Tag](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Name-Tag)
+  - [Horse Armor](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Name-Tag)
+  - [Saddle](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Saddle)
+  - [Leather](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Leather)
 - Commands
   - Smite
     - Spawns a lightning at the mentioned players location causing small amount of damage.
