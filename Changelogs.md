@@ -8,12 +8,14 @@
     - Playtime
     - Death_Count
     - Last_Played
+- Crafting Recipes
+  - Name Tag
 - Items
   - [Purple Gold](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold)
 
 # 1.0.0
 - Crafting Recipes
-  - Name Tag
+  - [Name Tag](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Angel-Block)
   - Iron/Gold/Diamond Horse armor
   - Saddle
   - Leather
