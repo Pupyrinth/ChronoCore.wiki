@@ -30,6 +30,7 @@
 - Dimensions
   - [Alpha](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Alpha)
   - [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis)
+  - [Space](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Space)
 - Effects
   - [Rainbow Poop](https://github.com/Aethrexal/Eternally-Random/wiki/Effect:-Rainbow-Poop)
 - Fluids
