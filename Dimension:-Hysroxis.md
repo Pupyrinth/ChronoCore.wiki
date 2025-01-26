@@ -2,7 +2,7 @@
 
 # Description
 - **At the moment there's no reason to go in here**
-- There's 0.25% of Lightning happening each Tick (There's 20 Ticks in 1 second)
+- There's 2.5% of Lightning happening each Tick (There's 20 Ticks in 1 second)
 - Wearing any kind of Armor will _increase_ your risk of getting struck by Lightning
 - Being underground or under a shelter will protect you from the Lightning
 
