@@ -6,7 +6,7 @@ Crafted in a normal Crafting Table
 - 4 Obsidian
 - 1 End Crystal
 
-![CraftingBedrockBreaker](https://github.com/user-attachments/assets/60321f4a-8092-456f-818f-2be3b2d9eca8)
+![CraftingBedrockBreaker](https://github.com/user-attachments/assets/f73cd4f5-751c-4fed-8783-a3c401620599)
 
 # Usage
 - Right click on Bedrock to break it.
