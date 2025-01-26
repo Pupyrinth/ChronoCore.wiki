@@ -15,6 +15,7 @@
   - [Alpha Oak Log](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Oak-Log)
   - [Alpha Oak Sapling](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Oak-Sapling)
   - [Alpha Poppy](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Poppy)
+  - [Alpha Sand](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Sand)
   - [Alpha Stone](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Stone)
 - Commands
   - [dc](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-dc)
