@@ -7,7 +7,7 @@ Crafted in a normal Smithing Table
 
 ![CraftingPurpleGold](https://github.com/user-attachments/assets/30c410dd-7579-49a8-9c92-92cb6f4d5e0e)
 
-# Mechanics
+# Usage
 - None
 
 # History
