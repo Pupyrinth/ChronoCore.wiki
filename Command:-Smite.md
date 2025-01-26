@@ -17,4 +17,4 @@ The configs for the command can be located in the file [eternallyrandom-server.t
 - Do_Damage | Default is _true_ | If it should damage the targeted player or just summon the lightning.
 
 # History
-- [1.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs): The command got added.
+- [1.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#1.0.0): The command got added.
