@@ -7,7 +7,7 @@ Crafted in a normal Crafting Table
 - 2 [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite)
 - 1 [Purple Gold Ingot](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold-Ingot)
 
-![CraftingGenerator](https://github.com/user-attachments/assets/e281c86e-8d60-4dd6-bd44-46f84190c06b)
+![CraftingGenerator](https://github.com/user-attachments/assets/9d0675f2-fdeb-4570-9f14-b1b66a41340e)
 
 # Mechanics
 - Generates power by pulling it from the [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis) dimension
