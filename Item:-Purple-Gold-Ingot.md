@@ -5,7 +5,7 @@ Crafted in a normal Smithing Table
 - 2 Purple Dye
 - 1 Golden Ingot
 
-![CraftingPurpleGold](https://github.com/user-attachments/assets/30c410dd-7579-49a8-9c92-92cb6f4d5e0e)
+![CraftingPurpleGoldIngot](https://github.com/user-attachments/assets/6ad34da3-4adb-4ec5-88a6-a8c9a1ec4563)
 
 # Usage
 - Used to craft [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator)
