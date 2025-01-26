@@ -1,4 +1,6 @@
 - [Home](https://github.com/Aethrexal/Eternally-Random/wiki)
 - [Changelogs](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs)
+- Blocks
+  - [Angel Block](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Angel-Block)
 - Dimensions
   - [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis)
