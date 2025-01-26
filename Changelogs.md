@@ -31,6 +31,8 @@
 - Fluids
   - [Alpha Water](https://github.com/Aethrexal/Eternally-Random/wiki/Fluid:-Alpha-Water)
   - [Colored Water](https://github.com/Aethrexal/Eternally-Random/wiki/Fluid:-Colored-Water)
+- Foods
+  - [Rainbow Poop](https://github.com/Aethrexal/Eternally-Random/wiki/Food:-Rainbow-Poop)
 - Items
   - [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite)
   - [Bedrock Breaker](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Bedrock-Breaker)
