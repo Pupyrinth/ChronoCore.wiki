@@ -4,9 +4,7 @@
 - Will drop when mined with Silk Touch.
 - Smelt [Alpha Sand](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Sand) in a Furnace
 
-![CraftingAlphaGlass](https://github.com/user-attachments/assets/35d5b070-f8e1-4c71-a1f0-8aefbc009710)
-
-
+![CraftingAlphaGlass](https://github.com/user-attachments/assets/a9c22893-716e-4bf6-8fdf-5b3eb9fb9530)
 
 # History
 - [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Block got added.
