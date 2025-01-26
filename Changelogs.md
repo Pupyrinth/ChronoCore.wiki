@@ -28,6 +28,8 @@
   - [Phantom Membrane](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Phantom-Membrane)
 - Dimensions
   - [Alpha](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Alpha)
+- Effects
+  - [Rainbow Poop](https://github.com/Aethrexal/Eternally-Random/wiki/Effect:-Rainbow-Poop)
 - Fluids
   - [Alpha Water](https://github.com/Aethrexal/Eternally-Random/wiki/Fluid:-Alpha-Water)
   - [Colored Water](https://github.com/Aethrexal/Eternally-Random/wiki/Fluid:-Colored-Water)
