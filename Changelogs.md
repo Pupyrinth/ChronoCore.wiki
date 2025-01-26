@@ -1,4 +1,4 @@
-# 2.0.0
+# 2.0.0 *Currently not Released
 - Blocks
   - [Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Acutoreite-Ore)
   - [Alpha Cobblestone](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Cobblestone)
