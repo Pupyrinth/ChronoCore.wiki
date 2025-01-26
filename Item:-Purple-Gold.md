@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/fad4f0f3-d90c-4929-a08a-6d2c1ccb0898" width="100">
+<img src="https://github.com/user-attachments/assets/fad4f0f3-d90c-4929-a08a-6d2c1ccb0898" width="150">
 
 # Obtaining
 Crafted in a normal Smithing Table
