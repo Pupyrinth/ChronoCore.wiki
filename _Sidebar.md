@@ -19,6 +19,7 @@
   - [Charged Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Charged-Acutoreite)
   - [Purple Gold](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold)
 - Stand Alone Mechanics
+  - [Death Counter](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Death-Counter)
   - [Shear on Wool](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Shear-On-Wool)
 - Stand Alone Recipes
   - [Horse Armor](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#horse-armor-irongolddiamond)
