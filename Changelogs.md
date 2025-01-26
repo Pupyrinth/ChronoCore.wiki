@@ -29,6 +29,7 @@
   - [Phantom Membrane](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Phantom-Membrane)
 - Dimensions
   - [Alpha](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Alpha)
+  - [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis)
 - Effects
   - [Rainbow Poop](https://github.com/Aethrexal/Eternally-Random/wiki/Effect:-Rainbow-Poop)
 - Fluids
