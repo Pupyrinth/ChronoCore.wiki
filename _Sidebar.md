@@ -8,6 +8,7 @@
   - [Angel Block](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Angel-Block)
 - Commands
   - [dc](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-dc)
+  - [played](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Played)
   - [playtime](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Playtime)
   - [smite](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Smite)
 - Dimensions
