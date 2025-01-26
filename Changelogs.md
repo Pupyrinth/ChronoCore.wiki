@@ -16,7 +16,7 @@
 # 1.0.0
 - Crafting Recipes
   - [Name Tag](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Name-Tag)
-  - [Horse Armor](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Name-Tag)
+  - [Horse Armor](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#horse-armor-irongolddiamond)
   - [Saddle](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Saddle)
   - [Leather](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Leather)
 - Commands
