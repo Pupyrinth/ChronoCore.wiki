@@ -1,0 +1,13 @@
+# 1.0.0
+- Crafting Recipes
+  - Name Tag
+  - Iron/Gold/Diamond Horse armor
+  - Saddle
+  - Leather
+- Commands
+  - Smite
+    - Spawns a lightning at the mentioned players location causing small amount of damage.
+    - Config to have it be for OPs only (default) or everyone.
+    - Config to disable damage (default on).
+- Blocks
+  - Angel Block
