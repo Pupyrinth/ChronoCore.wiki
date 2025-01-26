@@ -26,6 +26,17 @@ Shapeless crafting (Can be crafting in Inventory as well)
 ### History
 - [1.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#1.0.0): Recipe got added.
 
+## Phantom Membrane
+Crafted in the normal Crafting Table
+- 1 Leather
+- 4 String
+- 4 Rotten Flesh
+
+![CraftingPhantomMembrane](https://github.com/user-attachments/assets/1488e0d0-ef40-461f-8c34-14132b64b66a)
+
+### History
+- [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Recipe got added.
+
 ## Saddle
 Crafted in the normal Crafting Table
 - 5 Leather
