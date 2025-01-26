@@ -1,8 +1,10 @@
 - [Home](https://github.com/Aethrexal/Eternally-Random/wiki)
 - [Changelogs](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs)
+
 - Configs
   - [Common](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common)
   - [Server](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server)
+
 - Blocks
   - [Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Acutoreite-Ore)
   - [Angel Block](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Angel-Block)
@@ -19,33 +21,41 @@
   - [Alpha Sand](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Sand)
   - [Alpha Stone](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Stone)
   - [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator)
+
 - Commands
   - [dc](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-dc)
   - [played](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Played)
   - [playtime](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Playtime)
   - [smite](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Smite)
+
 - Dimensions
   - [Alpha](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Alpha)
   - [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis)
   - [Space](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Space)
+
 - Effects
   - [Rainbow Poop](https://github.com/Aethrexal/Eternally-Random/wiki/Effect:-Rainbow-Poop)
+
 - Fluids
   - [Alpha Water](https://github.com/Aethrexal/Eternally-Random/wiki/Fluid:-Alpha-Water)
   - [Colored Water](https://github.com/Aethrexal/Eternally-Random/wiki/Fluid:-Colored-Water)
+
 - Foods
   - [Rainbow Poop](https://github.com/Aethrexal/Eternally-Random/wiki/Food:-Rainbow-Poop)
+
 - Items
   - [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite)
   - [Bedrock Breaker](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Bedrock-Breaker)
   - [Charged Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Charged-Acutoreite)
   - [Purple Gold](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold)
   - [The Eternal Guide](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-The-Eternal-Guide)
+
 - Stand Alone Mechanics
   - [Death Counter](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Death-Counter)
   - [Last Played](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Last-Played)
   - [Playtime](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Playtime)
   - [Shear on Wool](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Shear-On-Wool)
+
 - Stand Alone Recipes
   - [Horse Armor](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#horse-armor-irongolddiamond)
   - [Leather](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Leather)
