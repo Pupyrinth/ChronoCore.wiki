@@ -11,6 +11,7 @@
 - Crafting Recipes
   - [Phantom Membrane](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Phantom-Membrane)
 - Items
+  - [Bedrock Breaker](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Bedrock-Breaker)
   - [Purple Gold](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold)
 
 # 1.0.0
