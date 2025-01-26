@@ -1,3 +1,12 @@
+## Horse Armor (Iron/Gold/Diamond)
+Crafted in a normal Crafting Table
+- 7 Iron Ingot/Golden Ingot/Diamond
+
+![CraftingHorseArmor](https://github.com/user-attachments/assets/66e7fc8d-cca6-4f25-a6f8-e0cb71ea4fed)
+
+### History
+- [1.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#1.0.0): Recipe got added.
+
 ## Leather
 Crafted in either Furnace or Blast Furnace
 - 1 Rotten Flesh
