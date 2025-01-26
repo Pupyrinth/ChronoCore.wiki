@@ -10,4 +10,4 @@
     - Config to have it be for OPs only (default) or everyone.
     - Config to disable damage (default on).
 - Blocks
-  - Angel Block
+  - [Angel Block](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Angel-Block)
