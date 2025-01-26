@@ -1,5 +1,9 @@
 <img src="https://github.com/user-attachments/assets/dbb3dade-257d-4861-8f7b-a880e9e3d55e" width="150">
 
+# Values
+- 1 Nutrition (Half a food bar)
+- 0.3 Saturation
+
 # Obtaining
 - Currently unobtainable
 
