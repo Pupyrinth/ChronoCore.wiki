@@ -1,4 +1,3 @@
-# Block Image
 ![Angel Block](https://github.com/user-attachments/assets/b9276420-d5a7-4477-967c-9df1b3b5ba9f)
 
 # Obtaining
