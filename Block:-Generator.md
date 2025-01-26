@@ -1,6 +1,7 @@
 ![GeneratorBlock](https://github.com/user-attachments/assets/56a19524-bf25-410a-b0fa-2b0fc2cb2947)
 
 # Obtaining
+
 Crafted in a normal Crafting Table
 - 
 
@@ -9,7 +10,7 @@ Crafted in a normal Crafting Table
 # Mechanics
 - Generates power by pulling it from the [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis) dimension
 - Charges certain items
-- If the Generator is full of power and is still On without the Auto-Off Module, it will explode with the 3x the power of TNT
+- If the Generator is full of power and is still On without the Auto-Off Module, it will explode with 3x the power of TNT
 
 # GUI
 ![GeneratorGUI](https://github.com/user-attachments/assets/e495edba-ee9f-4c12-9248-59db1ef33567)
