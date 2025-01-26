@@ -10,6 +10,8 @@
   - [Smite](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Smite)
 - Dimensions
   - [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis)
+- Items
+  - [Purple Gold](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold)
 - Stand Alone Recipes
   - [Horse Armor](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#horse-armor-irongolddiamond)
   - [Leather](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Leather)
