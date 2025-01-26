@@ -30,7 +30,7 @@ The defaults for this file is:
 ```
 
 # History
-- [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): These new configs were added
+- [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Some new configs were added.
   - Playtime
   - Death_Count
   - Last_Played
