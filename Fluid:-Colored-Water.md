@@ -1,7 +1,7 @@
 ![ColoredWater](https://github.com/user-attachments/assets/ad052642-494d-427d-a2a8-3d3cf3bf501a)
 
 # Obtaining
-Shapeless crafting (Can be crafted in Inventory as well)
+Shapeless crafting (Can be crafting in Inventory as well)
 - 1 _Any_ of the 16 dyes
 - 1 Water Bucket
 
