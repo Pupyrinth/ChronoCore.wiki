@@ -2,7 +2,9 @@
 Crafted in a normal Crafting Table
 - 7 Iron Ingot/Golden Ingot/Diamond
 
-![CraftingHorseArmor](https://github.com/user-attachments/assets/66e7fc8d-cca6-4f25-a6f8-e0cb71ea4fed)
+![CraftingIronHorseArmor](https://github.com/user-attachments/assets/d0583c7c-c1d8-4e6e-adc1-273f841a30cb)
+![CraftingGoldenHorseArmor](https://github.com/user-attachments/assets/621c3fb7-04a9-4639-964c-da223d5abac2)
+![CraftingDiamondHorseArmor](https://github.com/user-attachments/assets/b320191f-36f1-437c-a696-2d4119f3388b)
 
 ### History
 - [1.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#1.0.0): Recipe got added.
@@ -11,7 +13,7 @@ Crafted in a normal Crafting Table
 Crafted in either Furnace or Blast Furnace
 - 1 Rotten Flesh
 
-![CraftingLeather](https://github.com/user-attachments/assets/28acc314-18d3-414d-a76b-78ad750a22a5)
+![CraftingLeather](https://github.com/user-attachments/assets/1fc14029-7bf3-417e-aa60-41ae9ebd9668)
 
 ### History
 - [1.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#1.0.0): Recipe got added.
@@ -21,7 +23,7 @@ Shapeless crafting (Can be crafting in Inventory as well)
 - 1 String
 - 1 Golden Ingot
 
-![CraftingNameTag](https://github.com/user-attachments/assets/cf74a1b8-e275-42d2-abd2-9d2661cb4dfa)
+![CraftingNameTag](https://github.com/user-attachments/assets/34d0bf12-1ac5-458b-852a-b501b7b4200d)
 
 ### History
 - [1.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#1.0.0): Recipe got added.
@@ -32,7 +34,7 @@ Crafted in the normal Crafting Table
 - 4 String
 - 4 Rotten Flesh
 
-![CraftingPhantomMembrane](https://github.com/user-attachments/assets/1488e0d0-ef40-461f-8c34-14132b64b66a)
+![CraftingPhantomMembrane](https://github.com/user-attachments/assets/dcc7d621-9963-4490-8ba7-a45756a3c7b7)
 
 ### History
 - [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Recipe got added.
@@ -43,7 +45,7 @@ Crafted in the normal Crafting Table
 - 1 String
 - 2 Iron Ingots
 
-![CraftingSaddle](https://github.com/user-attachments/assets/18ae8c09-866d-42dd-89f9-161c67e9adeb)
+![CraftingSaddle](https://github.com/user-attachments/assets/22f35370-4fa8-4e61-8990-1e3ffb9ebd5c)
 
 ### History
 - [1.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#1.0.0): Recipe got added.
