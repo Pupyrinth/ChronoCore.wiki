@@ -26,6 +26,8 @@
 - Dimensions
   - [Alpha](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Alpha)
   - [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis)
+- Effects
+  - [Rainbow Poop](https://github.com/Aethrexal/Eternally-Random/wiki/Effect:-Rainbow-Poop)
 - Fluids
   - [Alpha Water](https://github.com/Aethrexal/Eternally-Random/wiki/Fluid:-Alpha-Water)
   - [Colored Water](https://github.com/Aethrexal/Eternally-Random/wiki/Fluid:-Colored-Water)
