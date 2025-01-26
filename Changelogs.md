@@ -1,6 +1,9 @@
 # 2.0.0
 - Blocks
   - [Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Acutoreite-Ore)
+- Configs
+  - [Common](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common)
+  - [Server](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server)
 
 # 1.0.0
 - Crafting Recipes
