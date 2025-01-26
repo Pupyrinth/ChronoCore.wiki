@@ -7,6 +7,15 @@
 ### History
 - [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Mechanic got added.
 
+## Last Played
+- If enabled, will track when someone last got on the server.
+- Only works in servers.
+- See when everyone last played by running [/played](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Played).
+- Config to Enable or Disable can be found in [eternallyrandom-server.toml](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server).
+
+### History
+- [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Mechanic got added.
+
 ## Playtime
 - If enabled, will track everyones playtime.
 - Only works in servers.
