@@ -11,4 +11,4 @@
 - Can be instantly broken with a fist.
 
 # History
-- [1.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#1.0.0)
+- [1.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#1.0.0): Block got added.
