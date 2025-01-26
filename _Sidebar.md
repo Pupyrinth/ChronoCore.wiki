@@ -7,8 +7,9 @@
   - [Alpha](https://github.com/Aethrexal/Eternally-Random/wiki/Biome:-Alpha)
 - Blocks
   - [Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Acutoreite-Ore)
-  - [Alpha Cobblestone](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Cobblestone)
   - [Angel Block](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Angel-Block)
+  - [Alpha Cobblestone](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Cobblestone)
+  - [Alpha Stone](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Stone)
 - Commands
   - [dc](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-dc)
   - [played](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Played)
