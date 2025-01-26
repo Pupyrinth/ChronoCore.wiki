@@ -1,7 +1,8 @@
 ## Death Counter
-- If enabled in [Server Configs](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server), each time you die it'll get counted.
+- If enabled, each time you die it'll get counted.
 - Only works in servers.
-- Get how many deaths everyone has by running [/dc](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-dc)
+- Get how many deaths everyone has by running [/dc](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-dc).
+- Config can be found in [eternallyrandom-server.toml](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server).
 
 ### History
 - [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Mechanic got added.
