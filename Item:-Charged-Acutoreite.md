@@ -4,7 +4,7 @@
 Crafted in a [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator)
 - 1 [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite)
 
-![CraftingChargedAcutoreite](https://github.com/user-attachments/assets/05dd7e69-8c9a-4737-a75c-377be45c69ff)
+![CraftingChargedAcutoreite](https://github.com/user-attachments/assets/f85bdfd7-7399-4d17-b406-6190ed6f91f7)
 
 # Usage
 - None
