@@ -3,7 +3,7 @@
 # Description
 - **At the moment there's no reason to go in here**
 - There's 2.5% chance of Lightning happening each Tick (There's 20 Ticks in 1 second)
-- Wearing any kind of Armor will _increase_ your risk of getting struck by Lightning
+- Wearing any kind of Armor will greatly increase the risk of getting struck by Lightning from 40 Blocks to 10
 - Being underground or under a shelter will protect you from the Lightning
 
 # Way In
@@ -20,4 +20,4 @@
 ![HysroxisDimensionPortalOut](https://github.com/user-attachments/assets/8b65a6ab-8503-4e1e-9efd-821580fe8a82)
 
 # History
-- [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0)
+- [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Dimension got added.
