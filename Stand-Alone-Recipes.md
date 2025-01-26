@@ -1,7 +1,3 @@
-Here's all the Recipes that's been added for Vanilla items.
-
----
-
 ## Name Tag
 Shapeless crafting (Can be crafting in Inventory as well)
 - 1 String
