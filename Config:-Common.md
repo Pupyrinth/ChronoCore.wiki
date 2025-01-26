@@ -8,7 +8,7 @@ The defaults for this file is:
   #How much power the generator should generate.
   #Range = 1-5000
   #Default = 2000
-  Generate_Amount = 5000
+  Generate_Amount = 2000
   #
   #If Unstable is Enabled, should the Generator damage the environment.
   #Default = true
