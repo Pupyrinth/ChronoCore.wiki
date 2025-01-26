@@ -1,0 +1,15 @@
+<img src="https://github.com/user-attachments/assets/a5027b30-5dac-4f2b-b244-1c9f91c6c9e2" width="150">
+
+# Obtaining
+Crafted in a normal Crafting Table
+- 4 [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite)
+- 4 Obsidian
+- 1 End Crystal
+
+![CraftingBedrockBreaker](https://github.com/user-attachments/assets/60321f4a-8092-456f-818f-2be3b2d9eca8)
+
+# Usage
+- Right click on Bedrock to break it.
+
+# History
+- [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Item got added.
