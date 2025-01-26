@@ -4,6 +4,7 @@
   - [Alpha Cobblestone](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Cobblestone)
   - [Alpha Dirt](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Dirt)
   - [Alpha Grass Block](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Grass-Block)
+  - [Alpha Oak Leaves](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Oak-Leaves)
   - [Alpha Oak Log](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Oak-Log)
   - [Alpha Stone](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Stone)
 - Commands
