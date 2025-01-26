@@ -1,6 +1,8 @@
 # 2.0.0
 - Blocks
   - [Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Acutoreite-Ore)
+- Commands
+  - [dc](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-dc)
 - Configs
   - [Common](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common)
     - Was created
