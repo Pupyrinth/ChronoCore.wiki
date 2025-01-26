@@ -1,6 +1,8 @@
 - [Home](https://github.com/Aethrexal/Eternally-Random/wiki)
 - [Changelogs](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs)
 - [Stand Alone Recipes](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes)
+  - [Name Tag](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Name-Tag)
+  - [Saddle](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Saddle)
 - Blocks
   - [Angel Block](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Angel-Block)
 - Commands
