@@ -11,7 +11,7 @@
 - Can only be used in Servers.
 
 # Configs
-The configs for the command can be located in the file [eternallyrandom-server.toml]((https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server)
+The configs for the command can be located in the file [eternallyrandom-server.toml](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server)
 - Enabled | Default is _true_ | Enables or Disables the command.
 - OP_Only | Default is _true_ | If only OPs should be allowed to use the command or not.
 - Do_Damage | Default is _true_ | If it should damage the targeted player or just summon the lightning.
