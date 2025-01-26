@@ -3,6 +3,7 @@
   - [Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Acutoreite-Ore)
 - Commands
   - [dc](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-dc)
+  - [playtime](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-playtime)
 - Configs
   - [Common](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common)
     - Was created
@@ -21,6 +22,7 @@
   - [Purple Gold](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold)
 - Mechanics
   - [Death Counter](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Death-Counter)
+  - [Playtime](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Playtime)
   - [Shear on Wool](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Shear-On-Wool)
 
 # 1.0.0
