@@ -9,6 +9,12 @@ Crafted in a normal Crafting Table
 - Charges certain items
 - If the Generator is full of power and is still On without the Auto-Off Module, it will explode with 3x the power of TNT
 
+# Configs
+The configs for the command can be located in the file [eternallyrandom-common.toml](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common)
+- Unstable | Default = true | If the Generator should explode when full on power
+- Does_Damage | Default = true | If Unstable is enabled but you don't want it to cause any damage
+- Generate_Amount | Default = 2000 | How much you want the Generator to generate. Min is 1 and Max is 5000
+
 # GUI
 ![GeneratorGUI](https://github.com/user-attachments/assets/e495edba-ee9f-4c12-9248-59db1ef33567)
 
