@@ -1,6 +1,8 @@
 # Required Parameters
 - player (The player you want to smite)
 
+# Parameters
+
 # Description
 - Let's you summon a lightning on the mentioned player.
 - If the damage is disabled it will only do the lightning.
