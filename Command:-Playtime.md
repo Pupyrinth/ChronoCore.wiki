@@ -5,7 +5,7 @@
 - None
 
 # Description
-- Gets everyone ones playtime.
+- Gets everyones playtime.
 
 # Configs
 The configs for the command can be located in the file [eternallyrandom-server.toml](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server)
