@@ -10,6 +10,7 @@
   - [Alpha Dandelion](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Dandelion)
   - [Alpha Dirt](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Dirt)
   - [Alpha Grass Block](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Grass-Block)
+  - [Alpha Gravel](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Gravel)
   - [Alpha Oak Leaves](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Oak-Leaves)
   - [Alpha Oak Log](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Oak-Log)
   - [Alpha Oak Sapling](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Oak-Sapling)
