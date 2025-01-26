@@ -16,4 +16,5 @@
   - [Horse Armor](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#horse-armor-irongolddiamond)
   - [Leather](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Leather)
   - [Name Tag](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Name-Tag)
+  - [Phantom Membrane](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Phantom-Membrane)
   - [Saddle](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Saddle)
