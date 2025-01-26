@@ -29,6 +29,7 @@
 - Dimensions
   - [Alpha](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Alpha)
 - Fluids
+  - [Alpha Water](https://github.com/Aethrexal/Eternally-Random/wiki/Fluid:-Alpha-Water)
   - [Colored Water](https://github.com/Aethrexal/Eternally-Random/wiki/Fluid:-Colored-Water)
 - Items
   - [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite)
