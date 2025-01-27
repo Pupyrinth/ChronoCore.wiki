@@ -39,6 +39,7 @@
   - [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite)
   - [Bedrock Breaker](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Bedrock-Breaker)
   - [Charged Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Charged-Acutoreite)
+  - [Module: Auto Power](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Module:-Auto-Power)
   - [Purple Gold Ingot](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold-Ingot)
   - [The Eternal Guide](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-The-Eternal-Guide)
 - Stand Alone Mechanics
