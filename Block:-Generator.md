@@ -11,7 +11,7 @@ Crafted in a normal Crafting Table
 
 # Mechanics
 - Generates power by pulling it from the [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis) dimension
-- If the Generator is full of power and is still On without the [Auto Off](https://github.com/Aethrexal/Eternally-Random/wiki/Module:-Auto-Off) Module, it will explode with 3x the power of TNT
+- If the Generator is full of power and is still On without the [Auto Power](https://github.com/Aethrexal/Eternally-Random/wiki/Module:-Auto-Power) Module, it will explode with 3x the power of TNT
 
 # Configs
 The configs for the block can be located in the file [eternallyrandom-common.toml](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common)
