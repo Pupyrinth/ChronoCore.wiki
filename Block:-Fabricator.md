@@ -2,11 +2,11 @@
 
 # Obtaining
 Crafted in a normal Crafting Table
-- 1 Glass Pane
+- 1 Crafter
 - 6 Iron Ingot
 - 2 [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite)
 
-![CraftingNetworkHub](https://github.com/user-attachments/assets/c7caada9-8f43-4910-93e6-9e5fd4389ba5)
+![FabricatorCrafting](https://github.com/user-attachments/assets/a58c089f-ce52-4f87-8443-53694c0daa78)
 
 # Mechanics
 - Crafts everything you'll need from this mod.
