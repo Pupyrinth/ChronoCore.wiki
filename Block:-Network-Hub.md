@@ -12,7 +12,7 @@ Crafted in a normal Crafting Table
 - Syncs all the machines and devices so they get the power from the [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator)
 
 # GUI
-![GeneratorGUI](https://github.com/user-attachments/assets/9094335b-6a87-440b-891a-7efe47fa0da3)
+![NetworkHubGUI](https://github.com/user-attachments/assets/b83db3bd-9ae1-4716-bff0-1275a701346e)
 
 # History
 - [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Block got added.
