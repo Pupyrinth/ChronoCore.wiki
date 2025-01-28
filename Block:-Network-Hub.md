@@ -6,7 +6,7 @@ Crafted in a normal Crafting Table
 - 6 Iron Ingot
 - 2 [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite)
 
-![CraftingNetworkHub](https://github.com/user-attachments/assets/a4215307-7392-44e5-829d-710723d2d9ad)
+![CraftingNetworkHub](https://github.com/user-attachments/assets/c7caada9-8f43-4910-93e6-9e5fd4389ba5)
 
 # Mechanics
 - Syncs all the machines and devices so they get the power from the [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator)
