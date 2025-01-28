@@ -45,6 +45,7 @@
   - [Charged Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Charged-Acutoreite)
   - [Module: Auto Power](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Module:-Auto-Power)
   - [Purple Gold Ingot](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold-Ingot)
+  - [Sync Device](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Sync-Device)
   - [The Eternal Guide](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-The-Eternal-Guide)
 - Mechanics
   - [Death Counter](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Death-Counter)
