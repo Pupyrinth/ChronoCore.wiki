@@ -7,6 +7,7 @@ Dropped from [Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki
 - Used to craft [Bedrock Breaker](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Bedrock-Breaker)
 - Used to craft [Charged Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Charged-Acutoreite)
 - Used to craft [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator)
+- Used to craft [Sync Device](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Sync-Device)
 - Used to craft [The Eternal Wiki](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-The-Eternal-Wiki)
 
 # History
