@@ -2,7 +2,7 @@
 
 # Obtaining
 Crafted in a normal Crafting Table
-- 1 Glass Pane
+- 1 Crafter
 - 6 Iron Ingot
 - 2 [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite)
 
