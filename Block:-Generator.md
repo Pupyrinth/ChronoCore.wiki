@@ -10,6 +10,7 @@ Crafted in a normal Crafting Table
 ![CraftingGenerator](https://github.com/user-attachments/assets/9d0675f2-fdeb-4570-9f14-b1b66a41340e)
 
 # Mechanics
+- Loads the Chunk it's placed in
 - Generates power by pulling it from the [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis) dimension
 - If the Generator is full of power and is still On without the [Auto Power](https://github.com/Aethrexal/Eternally-Random/wiki/Module:-Auto-Power) Module, it will explode with 3x the power of TNT
 
