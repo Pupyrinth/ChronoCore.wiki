@@ -12,7 +12,7 @@ Crafted in a normal Crafting Table
 - Used to craft everything in this mod.
 
 # GUI
-![NanoforgeGUI](https://github.com/user-attachments/assets/220ac85f-e3a9-424e-8494-eb94e59b03f6)
+![NanoforgeGUI](https://github.com/user-attachments/assets/8815ef53-073a-4783-89e6-57bd2e3a0900)
 
 # History
 - [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Block got added.
