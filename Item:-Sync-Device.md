@@ -9,7 +9,8 @@ Crafted in a normal Crafting Table
 ![CraftingSyncDevice](https://github.com/user-attachments/assets/e3b40b2b-884a-4450-81ea-b2c7b122382b)
 
 # Usage
-- W.I.P
+- Placed in the [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator) to get it's location.
+- Placed in various Machines and Devices to get access to the Generator.
 
 # History
 - [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Item got added.
