@@ -9,7 +9,7 @@ Crafted in a normal Smithing Table
 
 # Usage
 - Used to craft [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator)
-- Used to craft [Module: Auto Power](https://github.com/Aethrexal/Eternally-Random/wiki/Module:-Auto-Power)
+- Used to craft [Auto Power Module](https://github.com/Aethrexal/Eternally-Random/wiki/Module:-Auto-Power)
 
 # History
 - [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Item got added.
