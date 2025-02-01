@@ -4,7 +4,7 @@
 Currently unobtainable.
 
 # Usage
-- Used to craft [Module: Auto Power](https://github.com/Aethrexal/Eternally-Random/wiki/Module:-Auto-Power)
+- Used to craft [Auto Power Module](https://github.com/Aethrexal/Eternally-Random/wiki/Module:-Auto-Power)
 
 # History
 - [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Item got added.
