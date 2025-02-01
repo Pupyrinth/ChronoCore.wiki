@@ -21,7 +21,7 @@ The configs for the block can be located in the file [eternallyrandom-common.tom
 - Generate_Amount | Default = 2000 | How much you want the Generator to generate. Min is 1 and Max is 5000
 
 # GUI
-![GeneratorGUI](https://github.com/user-attachments/assets/2d8438c4-afc6-4a2a-8897-0eb028b9dca9)
+![GeneratorGUI](https://github.com/user-attachments/assets/4571536e-6113-407b-8b58-7c190b7842ac)
 
 # History
 - [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Block got added.
