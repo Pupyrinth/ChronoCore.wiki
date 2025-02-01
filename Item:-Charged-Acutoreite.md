@@ -4,7 +4,7 @@
 Crafted in the [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator)
 - 1 [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite)
 
-![CraftingChargedAcutorite](https://github.com/user-attachments/assets/c4021fa6-b776-45ba-b896-33e5a9e78ac3)
+![CraftingChargedAcutorite](https://github.com/user-attachments/assets/57755b06-77d7-4ff4-8b84-15f80ccb2e8a)
 
 # Usage
 - Used to craft [Auto Power Module](https://github.com/Aethrexal/Eternally-Random/wiki/Module:-Auto-Power)
