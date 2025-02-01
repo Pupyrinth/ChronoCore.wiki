@@ -19,6 +19,11 @@ The defaults for this file is:
   #Range = 1-100000
   #Default = 5000
   Auto_Power_Module = 5000
+  #
+  #How much energy it should cost to craft the Charged Acutoreite.
+  #Range = 1-100000
+  #Default = 6000
+  Charged_Acutoreite = 6000
 ```
 
 # History
