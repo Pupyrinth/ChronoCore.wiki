@@ -13,6 +13,12 @@ The defaults for this file is:
   #If Unstable is Enabled, should the Generator damage the environment.
   #Default = true
   Does_Damage = true
+
+[Energy_Cost]
+  #How much energy it should cost to craft the Auto Power Module.
+  #Range = 1-100000
+  #Default = 5000
+  Auto_Power_Module = 5000
 ```
 
 # History
