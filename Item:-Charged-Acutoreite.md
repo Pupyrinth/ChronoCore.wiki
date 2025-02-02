@@ -3,7 +3,7 @@
 # Obtaining
 Crafted in the [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator)
 - 1 [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite)
-- 6000 Energy (Default value unless changed in the [Configs](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common)
+- 6000 Energy (Default value unless changed in the [Configs](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common))
 
 # Usage
 - Used to craft [Auto Power Module](https://github.com/Aethrexal/Eternally-Random/wiki/Module:-Auto-Power)
