@@ -24,6 +24,11 @@ The defaults for this file is:
   #Range = 1-100000
   #Default = 6000
   Charged_Acutoreite = 6000
+  #
+  #How much energy it should cost to charge the Voidbridge.
+  #Range = 1-100000
+  #Default = 5000
+  Voidbridge = 5000
 ```
 
 # History
