@@ -1,4 +1,4 @@
-![AcutoreiteOreBlock](https://github.com/user-attachments/assets/81bd37fb-71b7-4693-bbce-77ec297f7fc2)
+![ChargedAcutoreiteOre](https://github.com/user-attachments/assets/99d438dd-28ec-4c21-a53e-4bca6e0e2b7b)
 
 # Obtaining
 - Can be found in [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis) between y -64 and 32
