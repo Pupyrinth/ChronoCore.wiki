@@ -42,6 +42,7 @@
   - [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite)
   - [Bedrock Breaker](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Bedrock-Breaker)
   - [Charged Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Charged-Acutoreite)
+  - [Empty Module](https://github.com/Aethrexal/Eternally-Random/wiki/Module:-Empty)
   - [Auto Power Module](https://github.com/Aethrexal/Eternally-Random/wiki/Module:-Auto-Power)
   - [Purple Gold Ingot](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold-Ingot)
   - [Sync Device](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Sync-Device)
