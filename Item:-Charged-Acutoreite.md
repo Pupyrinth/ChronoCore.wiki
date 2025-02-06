@@ -1,9 +1,8 @@
 <img src="https://github.com/user-attachments/assets/b8a4ac25-43bb-49f5-b6ab-0d55ef63fd6e" width="150">
 
 # Obtaining
-Crafted in the [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator)
-- 1 [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite)
-- 6000 Energy (Default value unless changed in the [Configs](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common))
+- Found generating in [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis)
+- Drop [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite) in [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis) to make lightning hit it
 
 # Usage
 - Used to craft [Auto Power Module](https://github.com/Aethrexal/Eternally-Random/wiki/Module:-Auto-Power)
