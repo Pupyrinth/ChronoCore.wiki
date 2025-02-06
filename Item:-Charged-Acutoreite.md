@@ -1,7 +1,7 @@
 <img src="https://github.com/user-attachments/assets/b8a4ac25-43bb-49f5-b6ab-0d55ef63fd6e" width="150">
 
 # Obtaining
-- Found generating in [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis)
+- Dropped from [Charged Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Charged-Acutoreite-Ore)
 - Drop [Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Acutoreite) in [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis) to make lightning hit it
 
 # Usage
