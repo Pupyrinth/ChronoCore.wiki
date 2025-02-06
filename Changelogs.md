@@ -13,6 +13,7 @@
   - [Alpha Poppy](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Poppy)
   - [Alpha Sand](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Sand)
   - [Alpha Stone](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Stone)
+  - [Charged Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Charged-Acutoreite-Ore)
   - [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator)
 - Commands
   - [dc](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-dc)
