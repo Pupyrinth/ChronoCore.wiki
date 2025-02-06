@@ -1,7 +1,7 @@
 <img src="https://github.com/user-attachments/assets/7e446d29-ce86-45fa-8cc0-084d94ab339d" width="150">
 
 # Obtaining
-Crafted in the normal Crafting table.
+Crafted in a normal Crafting Table
 - 8 Iron Ingot
 - 1 [Purple Gold Ingot](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold-Ingot)
 
