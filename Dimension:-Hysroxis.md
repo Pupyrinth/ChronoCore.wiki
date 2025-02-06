@@ -1,7 +1,6 @@
 ![HysroxisDimension](https://github.com/user-attachments/assets/acf77789-c6f8-439f-ba2f-4d90fa96e02c)
 
 # Description
-- **At the moment there's no reason to go in here**
 - The Dimension that the [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator) gets it's power from
 - There's 2.5% chance of Lightning happening each Tick (There's 20 Ticks in 1 second)
 - Wearing any kind of Armor will greatly increase the risk of getting struck by Lightning from 40 Blocks to 10
