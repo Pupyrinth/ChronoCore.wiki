@@ -13,6 +13,17 @@ The defaults for this file is:
   #If Unstable is Enabled, should the Generator damage the environment.
   #Default = true
   Does_Damage = true
+
+[Voidbridge]
+  #How much energy the Voidbridge should be able to hold.
+  #Range = 1-50000
+  #Default = 4000
+  Max_Energy = 4000
+  #
+  #How much energy it should cost to use the Voidbridge.
+  #Range = 1-50000
+  #Default = 250
+  Usage_Cost = 250
 ```
 
 # History
