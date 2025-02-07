@@ -8,5 +8,10 @@ Currently unobtainable
 # Usage
 - Let's you travel between the Dimensions (Overworld, [Alpha](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Alpha) and ~~[Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis)~~(Currently only possible through normal portal))
 
+# Configs
+The configs for the item can be located in the file [eternallyrandom-common.toml](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common)
+- Max_Energy | Default = 4000 | How much energy the Voidbridge should be able to hold. Min is 1 and Max is 50000
+- Usage_Cost | Default = 250 | How much energy it should cost to use the Voidbridge. Min is 1 and Max is 50000
+
 # History
 - [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Item got added.
