@@ -9,7 +9,7 @@ Crafted in the normal Crafting Table
 ![CraftingChunkLoadModule](https://github.com/user-attachments/assets/755e1fcf-9058-4769-960e-5b08a3b1b852)
 
 # Usage
-- ~~Used in the [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator) to make it load the chunk it's currently in~~ Does nothing at the moment
+- Used in the [Generator](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Generator) to make it load the chunk it's currently in
 
 # History
 - [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Item got added.
