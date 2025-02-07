@@ -5,7 +5,7 @@
 - 0.3 Saturation
 
 # Obtaining
-- Currently unobtainable
+- Has a 10% chance to drop when killing a Cow
 
 # Usage
 - Eat to gain the [Rainbow Poop](https://github.com/Aethrexal/Eternally-Random/wiki/Effect:-Rainbow-Poop) effect
