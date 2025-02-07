@@ -6,6 +6,7 @@
 
 # Usage
 - Used to craft [Auto Power Module](https://github.com/Aethrexal/Eternally-Random/wiki/Module:-Auto-Power)
+- Used to craft [Voidbridge](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Voidbridge)
 
 # History
 - [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Item got added.
