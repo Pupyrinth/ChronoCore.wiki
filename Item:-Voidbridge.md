@@ -1,9 +1,12 @@
 <img src="https://github.com/user-attachments/assets/578386a8-bc47-4e10-bbc0-d6966a1b1b6f" width="150">
 
 # Obtaining
-~~Crafted in a normal Crafting Table~~
+Crafted in a normal Crafting Table
+- 1 [Charged Acutoreite](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Charged-Acutoreite)
+- 1 Eye of Ender
+- 6 Iron Ingot
 
-Currently unobtainable
+![CraftingVoidbridge](https://github.com/user-attachments/assets/40272690-0e9b-4ebe-8ba8-3d0e04868a78)
 
 # Usage
 - Let's you travel between the Dimensions (Overworld, [Alpha](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Alpha) and ~~[Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis)~~(Currently only possible through normal portal))
