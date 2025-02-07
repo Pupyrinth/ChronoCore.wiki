@@ -49,6 +49,7 @@
   - [Purple Gold Ingot](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Purple-Gold-Ingot)
   - [Sync Device](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Sync-Device)
   - [The Eternal Guide](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-The-Eternal-Guide)
+  - [Voidbridge](https://github.com/Aethrexal/Eternally-Random/wiki/Item:-Voidbridge)
 - Mechanics
   - [Death Counter](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Death-Counter)
   - [Last Played](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Last-Played)
