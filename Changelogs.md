@@ -1,6 +1,7 @@
 # 2.0.1 W.I.P
 - Bug fixes
-  - Fixed a bug where [Shear on Wool](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Shear-On-Wool) didn't damage the shear
+  - [Shear on Wool](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Shear-On-Wool) should now damage the shear
+  - Now [Alpha Poppy](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Poppy) and [Alpha Dandelion](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Alpha-Dandelion) should only spawn in the [Alpha](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Alpha) dimension
 
 ---
 
