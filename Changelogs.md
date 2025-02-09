@@ -56,6 +56,8 @@
   - [Playtime](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Playtime)
   - [Shear on Wool](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Shear-On-Wool)
 
+---
+
 # 1.0.0
 - Crafting Recipes
   - [Name Tag](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Recipes#Name-Tag)
