@@ -1,6 +1,6 @@
 # 2.0.1 W.I.P
 - Bug fixes
-  - [Fixed](https://github.com/Aethrexal/Eternally-Random/issues/1) shears not taking damage when right clicked on wool
+  - Fixed a bug where [Shear on Wool](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Shear-On-Wool) didn't damage the shear
 
 ---
 
