@@ -1,4 +1,4 @@
-W.I.P
+Whatever is written here isn't final and can change at any point.
 
 # 2.1.0
 - [ ] Advancement for eating the poop
