@@ -15,7 +15,7 @@
 
 ### History
 - [2.0.2](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.2): Updates when a player both joins and leaves now
-- [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Mechanic got added.
+- [2.0.0](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs#2.0.0): Mechanic got added
 
 ## Playtime
 - If enabled, will track everyones playtime
