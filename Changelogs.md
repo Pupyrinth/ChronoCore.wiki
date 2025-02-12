@@ -1,5 +1,5 @@
 # 2.0.2 - *In Progress*
-- [Playtime](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Playtime)
+- [Last Played](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Last-Played)
   - Updates when a player both joins and leaves now
 
 ---
