@@ -1,9 +1,6 @@
 - [Home](https://github.com/Aethrexal/Eternally-Random/wiki)
 - [Changelogs](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs)
 - [Roadmap](https://github.com/Aethrexal/Eternally-Random/wiki/Roadmap)
-- Configs
-  - [Common](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common)
-  - [Server](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server)
 - Blocks
   - [Acutoreite Ore](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Acutoreite-Ore)
   - [Angel Block](https://github.com/Aethrexal/Eternally-Random/wiki/Block:-Angel-Block)
@@ -26,6 +23,9 @@
   - [played](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Played)
   - [playtime](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Playtime)
   - [smite](https://github.com/Aethrexal/Eternally-Random/wiki/Command:-Smite)
+- Configs
+  - [Common](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common)
+  - [Server](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server)
 - Dimensions
   - [Alpha](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Alpha)
   - [Hysroxis](https://github.com/Aethrexal/Eternally-Random/wiki/Dimension:-Hysroxis)
