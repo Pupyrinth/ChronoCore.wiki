@@ -1,3 +1,9 @@
+# 2.0.2 - *In Progress*
+- [Playtime](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Playtime)
+  - Updates when a player both joins and leaves now
+
+---
+
 # 2.0.1
 - Bug fixes
   - [Shear on Wool](https://github.com/Aethrexal/Eternally-Random/wiki/Stand-Alone-Mechanics#Shear-On-Wool) should now damage the shear
