@@ -1,5 +1,6 @@
 - [Home](https://github.com/Aethrexal/Eternally-Random/wiki)
 - [Changelogs](https://github.com/Aethrexal/Eternally-Random/wiki/Changelogs)
+- [Roadmap](https://github.com/Aethrexal/Eternally-Random/wiki/Roadmap)
 - Configs
   - [Common](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Common)
   - [Server](https://github.com/Aethrexal/Eternally-Random/wiki/Config:-Server)
